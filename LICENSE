@@ -1,0 +1,45 @@
+Squeezer Commercial Attribution License v1.0
+
+Copyright (c) 2025 wlazarz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to use, copy, modify, merge, publish, distribute, sublicense, and create derivative works of the Software, for both commercial and non-commercial purposes, subject to the following conditions.
+
+1. Preservation of Notices
+
+Any redistribution of the Software or a substantial portion of the Software, whether in source or binary form, must retain:
+
+the above copyright notice;
+this license; and
+any attribution notices included with the Software.
+2. Commercial Attribution
+
+When the Software or a substantial portion of the Software is incorporated into a Commercial Product or Commercial Service, the following attribution must be displayed in at least one reasonably accessible location, such as the product documentation, legal notices, an “About” section, or the product website:
+
+This product uses Squeezer clustering code available at
+https://github.com/wlazarz/squeezer-categorical-clustering
+
+The attribution must be reasonably visible to users or customers of the Commercial Product or Commercial Service.
+
+3. Commercial Use
+
+“Commercial Use” means use of the Software primarily intended to generate revenue, provide a paid product or service, or support commercial business operations.
+
+Commercial Use includes offering the Software or functionality substantially based on the Software as part of a hosted service, software-as-a-service offering, paid application, or paid professional service.
+
+Use of the Software for evaluation, education, personal projects, academic research, or non-commercial open-source development is not Commercial Use, unless the Software is incorporated into a paid product or service.
+
+4. No Endorsement
+
+The names of the copyright holder, the authors of the referenced Squeezer publication, and the project contributors may not be used to endorse or promote products derived from the Software without prior written permission.
+
+5. Termination
+
+The rights granted under this license terminate automatically if you materially breach its terms.
+
+Your rights will be reinstated if you correct the breach within 30 days after becoming aware of it.
+
+6. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE SOFTWARE.
