@@ -1,4 +1,4 @@
-```
+
 # Squeezer Clustering
 
 A faithful Python implementation of the **Squeezer** algorithm for clustering
